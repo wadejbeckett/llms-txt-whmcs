@@ -1,0 +1,14 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-addons",
+  "name": "llmstxt",
+  "license": "AGPL-3.0-or-later",
+  "category": "utilities",
+  "description": {
+    "name": "llms.txt",
+    "tagline": "Generates /llms.txt for the WHMCS site and keeps it current.",
+    "long": "Generates /llms.txt (https://llmstxt.org/) from a Markdown template filled with the visible product catalogue and its prices in the default currency, published announcements, public knowledgebase articles and sitemap pages. Regenerates on the daily cron and after product or announcement edits, writes the file atomically, and keeps the last good file when the template has an error."
+  },
+  "support": { "docs_url": "https://github.com/wadejbeckett/llms-txt-whmcs" },
+  "authors": [ { "name": "Noiz" } ]
+}
