@@ -190,6 +190,16 @@ The unit suite needs no database and no network. The integration suite (`tests/i
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for conventions and [SECURITY.md](SECURITY.md) for reporting security problems.
 
+## Support this project
+
+llms.txt for WHMCS is free software from Noiz. If it is useful to you, the main way to support its development is a donation in Monero (XMR):
+
+```text
+44BtMn9izxH8mK2yFbSdY6Di7TNobkLbnHdZ6gZQjukCME5vsNhtPRtH4TcVkDHKHLhSpAJbsjv8gCdYuSZVMpXgMkUC1hV
+```
+
+You can also help by reporting bugs, sending fixes or starring the repository.
+
 ## Licence
 
 AGPL-3.0-or-later. See [LICENSE](LICENSE).
