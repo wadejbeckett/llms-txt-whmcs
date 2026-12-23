@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+The add-on directory now includes the full AGPLv3 text for manual installations. The licence terms are unchanged.
+
 ## 0.1.0
 
 First release.

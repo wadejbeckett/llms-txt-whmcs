@@ -10,7 +10,7 @@ namespace LlmsTxt;
 final class Module
 {
     public const NAME = 'llmstxt';
-    public const VERSION = '0.1.0';
+    public const VERSION = '0.1.1';
     public const FILENAME = 'llms.txt';
 
     /** @var \Closure(string): void */
